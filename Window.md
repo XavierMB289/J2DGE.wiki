@@ -11,16 +11,16 @@ All the publicly usable variables are:
 
 ## Public Methods/Functions
 This is a list of all the publicly available methods.
-* Window(String, String[]): Takes in a name, and the set of arguments passed through main(String[] args)
-* setFullscreen(): sets the window to fullscreen
-* setWindowSize(Dimension): sets the size of the window to the dimension
-* changeLocation(int, int): **adds** the given ints to the x and y values of the window respectively
-* addMouseListen, addMouseMotionListen, addMouseWheelListen, addComp: takes in and adds the appropriate components to the jframe.
-* setMenuBar(JMenuBar): allows the addition of a menu bar to the window
-* setVisible(): finishes the creation of the window
-* stop(): stops all processes and shuts down the program.
-* run, paint, update: **although it is public, do not call this function!**
-* drawCenteredString(Graphics2D, String, Rectangle): Draws the string in the middle of the rectangle
-* drawCenteredImage(Graphics2D, Image, Rectangle): Draws the images in the middle of the rectangle
-* addFont(int, String): adds an uninstalled font to the program. Takes in an int of Font.FONT_FORMAT, and a String of fontPath
-* getImage(String): gets the image from the arraylist based on name.
+* `Window(String, String[])`: Takes in a name, and the set of arguments passed through main(String[] args)
+* `setFullscreen()`: sets the window to fullscreen
+* `setWindowSize(Dimension)`: sets the size of the window to the dimension
+* `changeLocation(int, int)`: **adds** the given ints to the x and y values of the window respectively
+* `addMouseListen, addMouseMotionListen, addMouseWheelListen, addComp`: takes in and adds the appropriate components to the jframe.
+* `setMenuBar(JMenuBar)`: allows the addition of a menu bar to the window
+* `setVisible()`: finishes the creation of the window
+* `stop()`: stops all processes and shuts down the program.
+* `run, paint, update`: **although it is public, do not call this function!**
+* `drawCenteredString(Graphics2D, String, Rectangle)`: Draws the string in the middle of the rectangle
+* `drawCenteredImage(Graphics2D, Image, Rectangle)`: Draws the images in the middle of the rectangle
+* `addFont(int, String)`: adds an uninstalled font to the program. Takes in an int of Font.FONT_FORMAT, and a String of fontPath
+* `getImage(String)`: gets the image from the arraylist based on name.

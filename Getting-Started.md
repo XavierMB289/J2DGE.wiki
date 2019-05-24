@@ -1,4 +1,3 @@
-# Getting Started
 Okay, to get started, you will need:
 * Eclipse (Or any other java IDE)
 * The newest version of this project downloaded onto your computer

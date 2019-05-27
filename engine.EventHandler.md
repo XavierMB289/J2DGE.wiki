@@ -1,4 +1,4 @@
-This class is used to create game events. You can call it through the LINK HERE FOR WINDOW class.
+This class is used to create game events. You can call it through the engine.Window class.
 
 ### Public Methods:
 * EventHandler(): initializes ArrayLists

@@ -4,7 +4,9 @@ All the publicly usable variables are:
 * `int WIDTH, HEIGHT`: These represent the WIDTH/HEIGHT of the window and are only set after calling `setVisible()`
 * `Rectangle WINDOW_RECT, TOP_RECT, BOTTOM_RECT`: WINDOW holds the whole window as a rect, TOP only holds the top, and BOTTOM only holds the bottom.
 * `int W12, H12`: 1/12 of the WIDTH/HEIGHT variables
-* `EventHandler EH`: Link Here
+* `EventHandler EH`: Allows the addition of events in your programs
+* `AudioHandler AH`: Audio Handling.
+* `Functions functions`: custom functions used throughout the library. Please use them as needed as well.
 * `ArrayList<AppPage> pages`: allows you to add your own pages to the pool.
 * `String currentPage`: allows you to set the currently displayed page.
 * `ArrayList<ImageItem> images`: a collection of all the image files stored inside the folder you make called `img`.

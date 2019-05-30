@@ -17,7 +17,8 @@ There are 2 ways to do this. The first way shown will be as an external project.
 2. Click on `General > Existing Projects into Workspace...`
 3. Select `Browse` and navigate to the SRC file you downloaded.
 4. Click on the project `GameEngine` and click `Finish`
-5. Complete steps 1-5 above, but on step 4 instead of clicking on 'Add External Class Folder', click `Add Class Folder`
+5. Complete steps 1 and 2 above.
+6. Click on `Projects`, and click on `Add...`
 
 ## Code:
 To begin, create a package and a class (name them whatever you want). In the class file, extend Window (window.Window). Now you are able to start coding your game. Now, create the starting function (public static void main) and inside it create a new instance of your class. In your class' constructor, put `super("Generic Name", null)`. Below that, place the line `setWindowSize(new Dimension(300, 300))`. Below that, place call the function `setVisible()` and now you have a window! Below is a representation of the code used.

@@ -36,3 +36,6 @@ public class Main() extends Window{
 }
 
 ```
+
+### Side-notes:
+When the coffeeDev.credit AppPage finishes, the currentPage variable of engine.Window automatically sets to "mainMenu"

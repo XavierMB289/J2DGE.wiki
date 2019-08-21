@@ -25,7 +25,7 @@ To begin, create a package and a class (name them whatever you want). In the cla
 
 ```
 
-public class Main() extends Window{
+public class Main extends Window{
   public Main(){
     super("Generic Name", null);
     setWindowSize(new Dimension(300, 300));
@@ -39,4 +39,4 @@ public class Main() extends Window{
 ```
 
 ### Side-notes:
-When the coffeeDev.credit AppPage finishes, the currentPage variable of engine.Window automatically sets to "mainMenu"
+When the coffeeDev.credit AppPage finishes, the currentPage variable of engine.Window automatically sets to "mainMenu". It will paint the AppPage called MainMenu, located at pages.MainMenu.

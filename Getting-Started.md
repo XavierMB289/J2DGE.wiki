@@ -5,11 +5,11 @@ Okay, to get started, you will need:
 
 There are 2 ways to do this. The first way shown will be as an external project. The second way that is shown will be importing the project.
 
-### External Project Steps:
+### External Project Steps (JAR Files):
 1. Open up eclipse and start a new project. Name it whatever you want (please dont actually name it "whatever you want").
 2. Right click on your project and select `Properties`
 3. Click on `Java Build Path` on the left hand side and find the tab labeled `Libraries`
-4. Click on `Add External Class Folder...` and navigate to the project file (NOT THE SRC. You want all the other files.)
+4. Click on `Add External Class Folder...` and navigate to the project file (NOT THE SRC. You want the *.JAR file)
 5. Click on `Apply and Close`! You should be able to use the project now!
 
 ### Internal Project Steps:

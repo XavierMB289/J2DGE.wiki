@@ -1,1 +1,1 @@
-If you'd like to contribute, please allow time for your work to be added to the wiki.
+The wiki is currently being updated more frequently. If you have troubles/conerns, please fill out an issue form.

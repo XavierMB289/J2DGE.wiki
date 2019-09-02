@@ -6,7 +6,7 @@ Now that you've read and understood how to create a basic Window, now we're goin
 
 ### Creating an AppPage
 
-Now, in order to get started with this, within the _/src/_ directory, create a new directory called _/pages/_. Now, within this newly created _/pages/_ directory, create a new class called `MainMenu.class` (spelled just like that). Now have that class extend `AppPage`. Have the IDE autopopulate the constructor. Now, with the newest version, you'll have to call `super.init()` within the `init` method. The resulting class should look like this:
+Now, in order to get started with this, within the _/src/_ directory, create a new directory called _/pages/_. Now, within this newly created _/pages/_ directory, create a new class called `MainMenu.java` (spelled just like that). Now have that class extend `AppPage`. Have the IDE autopopulate the constructor. Now, with the newest version, you'll have to call `super.init()` within the `init` method. The resulting class should look like this:
 ```
 public class MainMenu extends AppPage {
 

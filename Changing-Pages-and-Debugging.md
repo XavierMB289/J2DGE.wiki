@@ -37,3 +37,5 @@ Now, draw some graphics, run the code, and watch the magic happen
 ### Debugging
 
 It's really easy. All you have to do it export the project into a jar, and run that JAR with the command `java -jar PATH_TO_JAR -debug=1` in Command Prompt.
+
+PREVIOUS PAGE: [Getting Started](https://github.com/XavierMB289/java2DGameEngine/wiki/Getting-Started)

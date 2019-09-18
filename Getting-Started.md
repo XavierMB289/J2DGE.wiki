@@ -41,4 +41,4 @@ public class Main extends Window{
 ### Side-notes:
 When the coffeeDev.credit AppPage finishes, the currentPage variable of engine.Window automatically sets to "mainMenu". It will paint the AppPage called MainMenu, located at pages.MainMenu.
 
-Next: Creating AppPages and Debugging
+Next: [Getting Started](https://github.com/XavierMB289/java2DGameEngine/wiki/Getting-Started)
